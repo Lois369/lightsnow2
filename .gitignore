@@ -1,0 +1,6 @@
+archive/
+*.png
+*.log
+.claude/
+Thumbs.db
+.DS_Store
